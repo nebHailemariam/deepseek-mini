@@ -1,0 +1,15 @@
+[project]
+name = "deepseek-mini"
+version = "0.1.0"
+description = "Implementation of DeepSeek’s major novel components for learning and experimentation purposes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+
+dependencies = [
+    "transformers>=4.57.3",
+    "torch>=2.9.1",
+    "accelerate>=1.12.0",
+    "jupyter>=1.1.1",
+]
+
