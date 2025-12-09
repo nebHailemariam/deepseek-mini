@@ -2,9 +2,9 @@
 
 ### Motivation
 
-This repository contains my implementation of the core components of DeepSeek's novel models, including Mixture of Experts (MOE), Rotary Positional Encoding (RoPE), and Multi-head Latent Attention Mechanism. I had a fun experience reading through [Build a DeepSeek Model (From Scratch)](https://www.manning.com/books/build-a-deepseek-model-from-scratch) and implementing the core components.
+This repository contains my implementation of the core components of DeepSeek's novel models, including Mixture of Experts (MOE), Multi-head Latent Attention Mechanism, and Rotary Positional Encoding (RoPE). I had a fun experience reading through [Build a DeepSeek Model (From Scratch)](https://www.manning.com/books/build-a-deepseek-model-from-scratch) and implementing these core components has solidified my understanding of MLA kv-caching and MOE model architecture, which helps reduce inference latency.
 
-You would probably need to attend a lecture or read a book to understand the nitty-gritty details of the entire DeepSeek. But this repository is useful to understand some noteworthy points that I want to list here. The architecture diagram below (Figure 1) provides a visual overview of how these components work together.
+You would probably need to attend a lecture or read a book to understand the nitty-gritty details of the entire DeepSeek. But this repository is useful to understand some noteworthy points that I list below. The architecture diagram below (Figure 1) provides a visual overview of how these components work together.
 
 ![DeepSeek R1 Architecture](assets/image.png)
 
